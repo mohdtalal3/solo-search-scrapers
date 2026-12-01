@@ -100,6 +100,7 @@ import brodies
 import shepwedd
 import burnesspaull
 import scottishfinancialnews
+import lindsays
 
 
 class TeeStream:
@@ -448,6 +449,9 @@ def run_all_scrapers():
 
     run_scraper("Scottish Financial News", scottishfinancialnews.main)  # multi-company: checked internally
     time.sleep(5)
+
+    # run_scraper("Lindsays", lindsays.main)  # multi-company: checked internally
+    # time.sleep(5)
 
     elapsed_time = time.time() - start_time
     minutes = int(elapsed_time // 60)
